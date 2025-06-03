@@ -10,7 +10,7 @@ Additionally, NORI supports xApp development based on **service models RAN Contr
 
 ## 🚀 Getting Started with Blueprints
 
-A simple and fast way to start using the NORI module is through the available **blueprints**. These are pre-configured virtual environments that include **ns-3**, the **5G-LENA module**, **NORI**, and supporting **xApps** ready to run.
+A simple and fast way to start using the NORI module is through the available **blueprints**. These are pre-configured virtual environments that include **ns-3.42**, the **5G-LENA module v3.3.1**, **NORI v2.0**, and supporting **xApps** ready to run.
 
 The blueprints allow you to execute provided examples with minimal setup, making it ideal for research, prototyping, and testing.
 
