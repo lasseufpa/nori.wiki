@@ -145,4 +145,4 @@ In the **ns-3** terminal, you will see encoded **RIC Indication** data and the *
 
 # Contact
 
-* **Email:** [[andrey.oliveira@itec.ufpa.br](mailto:andrey.oliveira@itec.ufpa.br)](mailto:andrey.oliveira@itec.ufpa.br)
+* **Email:** [[andrey.oliveira@itec.ufpa.br](mailto:andrey.oliveira@itec.ufpa.br)]
