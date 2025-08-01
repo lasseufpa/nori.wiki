@@ -19,7 +19,7 @@
 * Dependencies
 * How to install and integrate with:
 
-  * ns-3 (vX.XX)
+  * ns-3 (v3.42)
   * 5G-LENA
   * E2Sim
 * Reference to blueprint if user wants pre-configured setup
