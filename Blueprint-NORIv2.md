@@ -4,7 +4,7 @@ In the *README.md* file of the **nori** module, located at `/home/openran-br/ns-
 
 # Running the Blueprint-NS3-NORIv2:
 
-1. Download the `.zip` file.
+1. Download the `.zip` file. [Nori Nextcloud](https://nextcloud.lasseufpa.org/s/jXaEsqECXiEQfys)
 2. Unzip the file. It contains the blueprint's virtual disk in `.vdi` format.
 3. Open **VirtualBox**, go to **Tools → Media → Add Disk**, and select the unzipped virtual disk.
 
